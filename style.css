@@ -1,0 +1,125 @@
+
+/* PROJECT INTRO */
+.project-intro {
+    max-width: 650px;
+    margin: -15px auto 35px;
+    color: #806b75;
+}
+
+/* PROJECT GRID */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+/* PROJECT CARDS */
+.project-card {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 24px;
+    text-align: left;
+    border: 1px solid #f8dce7;
+    box-shadow: 0 8px 25px rgba(200, 120, 150, 0.08);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(200, 120, 150, 0.15);
+}
+
+.project-card.featured {
+    border: 2px solid #e78eae;
+    background: linear-gradient(145deg, #ffffff, #fff5f8);
+}
+
+/* PROJECT ICON */
+.project-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* PROJECT CATEGORY */
+.project-category {
+    display: inline-block;
+    background: #fff0f5;
+    color: #c75d88;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 6px 13px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+}
+
+/* PROJECT TITLE */
+.project-card h3 {
+    color: #b6537b;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* PROJECT DESCRIPTION */
+.project-card p {
+    color: #74616a;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 100px;
+}
+
+/* TECHNOLOGY TAGS */
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 20px 0;
+}
+
+.tech-tags span {
+    background: #fff0f5;
+    color: #b6537b;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* PROJECT LINKS */
+.project-links {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #f5dce6;
+}
+
+.project-links a {
+    color: #c75d88;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project-links a:hover {
+    color: #8e355b;
+    text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 25px;
+    }
+
+    .project-card p {
+        min-height: auto;
+    }
+}
